@@ -1,0 +1,14 @@
+reference/
+.DS_Store
+# private planning notes (they contain personal details)
+/docs/
+/CLAUDE_MUST_READ.md
+/MASTERPLAN.md
+/PHASES.md
+/PHASE_STATUS.md
+/PROJECT_STRUCTURE.md
+/API_CONTRACTS.md
+/GITHUB_UPDATE_PUSH.md
+
+# local PC tester (built by tools/make-simulator.mjs)
+/phone-test.html
